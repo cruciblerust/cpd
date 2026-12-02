@@ -1,0 +1,8 @@
+threshold	frameworkSrc	frameworkTest	frameworkBoiler	skeletonSrc	skeletonTest	skeletonBoiler	adminSrc	adminTest	adminBoiler	inertiaSrc	inertiaTest	inertiaBoiler
+60	587	1271	381	0	0	0	38	8	33	2	12	3
+80	203	425	208	0	0	0	19	1	16	0	2	0
+100	96	182	121	0	0	0	11	0	8	0	0	0
+120	61	107	73	0	0	0	7	0	4	0	0	0
+130	47	87	61	0	0	0	4	0	4	0	0	0
+150	34	51	35	0	0	0	2	0	2	0	0	0
+200	17	16	8	0	0	0	0	0	0	0	0	0

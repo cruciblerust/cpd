@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">cargo-cpd mascot: a kawaii Ferris the crab with a loupe</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4EC"/>
+      <stop offset="1" stop-color="#FFE0CC"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFA468"/>
+      <stop offset="1" stop-color="#F06A2C"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A5C86"/>
+      <stop offset="1" stop-color="#2C3A5C"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCEAFB"/>
+    </radialGradient>
+    <clipPath id="lens"><circle cx="300" cy="262" r="58"/></clipPath>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- sparkles -->
+  <g fill="#FFFFFF" stroke="#F3B994" stroke-width="2" stroke-linejoin="round">
+    <path d="M98 92 l7 17 l17 7 l-17 7 l-7 17 l-7 -17 l-17 -7 l17 -7 z"/>
+    <path d="M412 78 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z"/>
+    <path d="M444 168 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/>
+    <path d="M60 300 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/>
+  </g>
+  <!-- ground shadow -->
+  <ellipse cx="240" cy="414" rx="150" ry="14" fill="#E8B79A" opacity="0.45"/>
+
+  <!-- legs: navy line under orange, three a side -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#26324D" stroke-width="22">
+      <path d="M128 322 q-34 14 -44 50"/><path d="M150 340 q-26 22 -30 56"/><path d="M178 352 q-14 24 -12 50"/>
+      <path d="M352 322 q34 14 44 50"/><path d="M330 340 q26 22 30 56"/><path d="M302 352 q14 24 12 50"/>
+    </g>
+    <g stroke="#F37A3C" stroke-width="11">
+      <path d="M128 322 q-34 14 -44 50"/><path d="M150 340 q-26 22 -30 56"/><path d="M178 352 q-14 24 -12 50"/>
+      <path d="M352 322 q34 14 44 50"/><path d="M330 340 q26 22 30 56"/><path d="M302 352 q14 24 12 50"/>
+    </g>
+  </g>
+
+  <!-- left arm and waving pincer -->
+  <path d="M112 280 q-38 -8 -54 -52" stroke="#26324D" stroke-width="24" fill="none" stroke-linecap="round"/>
+  <path d="M112 280 q-38 -8 -54 -52" stroke="#F37A3C" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <g transform="rotate(-20 60 200)">
+    <path d="M58 228 c-32 -4 -42 -46 -18 -66 c14 -12 36 -10 44 2 c-12 4 -18 14 -14 26 c10 -4 22 0 26 10 c-6 20 -20 30 -38 28 z"
+          fill="url(#shell)" stroke="#26324D" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+
+  <!-- body -->
+  <path d="M90 290
+           C 90 216, 156 178, 240 178
+           C 324 178, 390 216, 390 290
+           C 390 344, 330 368, 240 368
+           C 150 368, 90 344, 90 290 Z" fill="url(#shell)" stroke="#26324D" stroke-width="8"/>
+  <!-- shell spikes -->
+  <g fill="#F06A2C" stroke="#26324D" stroke-width="6" stroke-linejoin="round">
+    <path d="M100 240 l-28 -14 l34 -6 z"/>
+    <path d="M126 208 l-14 -28 l32 12 z"/>
+    <path d="M380 240 l28 -14 l-34 -6 z"/>
+    <path d="M354 208 l14 -28 l-32 12 z"/>
+  </g>
+  <!-- shine -->
+  <ellipse cx="172" cy="220" rx="40" ry="11" fill="#FFFFFF" opacity="0.35"/>
+
+  <!-- cap -->
+  <path d="M146 198 C 154 116, 326 116, 334 198 Z" fill="url(#cap)" stroke="#1A2238" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M128 198 Q 240 176 354 194 Q 366 208 342 214 Q 240 198 134 216 Q 114 208 128 198 Z" fill="#2C3A5C" stroke="#1A2238" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="240" cy="122" r="10" fill="#2C3A5C" stroke="#1A2238" stroke-width="5"/>
+  <!-- "CPD" in Chocho Aura, as outlines -->
+  <path fill="#FFFFFF" d="M218.289 181.678Q216.587 181.954 214.58599999999998 182.138Q212.58499999999998 182.322 210.837 182.322Q202.971 182.322 198.99200000000002 178.18200000000002Q195.013 174.042 195.013 165.716Q195.013 157.39 199.015 153.25Q203.017 149.11 210.88299999999998 149.11Q212.58499999999998 149.11 214.54 149.294Q216.495 149.478 218.15099999999998 149.754Q219.623 149.984 220.40499999999997 151.18Q221.18699999999998 152.376 220.911 153.986L220.72699999999998 154.952Q220.451 156.424 219.416 157.091Q218.381 157.758 216.81699999999998 157.39Q214.74699999999999 156.88400000000001 212.72299999999998 156.7Q210.69899999999998 156.516 209.319 156.746Q206.697 157.16 205.11 159.253Q203.523 161.346 203.523 165.716Q203.523 170.086 205.11 172.179Q206.697 174.272 209.319 174.64Q210.69899999999998 174.87 212.769 174.709Q214.839 174.548 216.95499999999998 174.042Q218.519 173.674 219.554 174.31799999999998Q220.589 174.962 220.86499999999998 176.48L221.04899999999998 177.446Q221.325 179.056 220.543 180.252Q219.761 181.448 218.289 181.678ZM227.09699999999998 152.79Q227.09699999999998 151.226 228.03999999999996 150.28300000000002Q228.98299999999998 149.34 230.547 149.34H237.63099999999997Q245.313 149.34 249.177 152.537Q253.041 155.734 253.041 162.174Q253.041 168.522 249.177 171.719Q245.313 174.916 237.58499999999998 174.916H235.147V178.55Q235.147 180.114 234.204 181.05700000000002Q233.261 182.0 231.69699999999997 182.0H230.547Q228.98299999999998 182.0 228.03999999999996 181.05700000000002Q227.09699999999998 180.114 227.09699999999998 178.55ZM237.44699999999997 167.188Q239.47099999999998 167.188 240.82799999999997 166.935Q242.185 166.682 242.99 166.107Q243.795 165.532 244.14 164.543Q244.48499999999999 163.554 244.48499999999999 162.128Q244.48499999999999 160.656 244.14 159.667Q243.795 158.678 242.99 158.103Q242.185 157.528 240.82799999999997 157.298Q239.47099999999998 157.068 237.44699999999997 157.068H235.147V167.188ZM257.801 152.79Q257.801 151.226 258.744 150.28300000000002Q259.687 149.34 261.251 149.34H268.795Q276.84499999999997 149.34 280.91599999999994 153.411Q284.98699999999997 157.482 284.98699999999997 165.716Q284.98699999999997 173.858 280.91599999999994 177.929Q276.84499999999997 182.0 268.795 182.0H261.251Q259.687 182.0 258.744 181.05700000000002Q257.801 180.114 257.801 178.55ZM268.427 174.272Q270.727 174.272 272.268 173.858Q273.80899999999997 173.444 274.729 172.432Q275.649 171.42 276.03999999999996 169.78699999999998Q276.431 168.154 276.431 165.67000000000002Q276.431 163.14 276.063 161.48399999999998Q275.695 159.828 274.775 158.839Q273.855 157.85 272.31399999999996 157.459Q270.77299999999997 157.068 268.427 157.068H265.851V174.272Z"/>
+
+  <!-- face (the right eye is behind the loupe) -->
+  <ellipse cx="184" cy="266" rx="28" ry="32" fill="#1E2740"/>
+  <circle cx="173" cy="253" r="11" fill="#FFFFFF"/>
+  <circle cx="194" cy="279" r="5" fill="#FFFFFF"/>
+  <ellipse cx="144" cy="312" rx="20" ry="11" fill="#FF6F8E" opacity="0.6"/>
+  <path d="M218 312 q14 14 28 0" stroke="#1E2740" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- heart -->
+  <path d="M232 346 c-7 -11 -23 -4 -16 9 l16 14 l16 -14 c7 -13 -9 -20 -16 -9 z" fill="#FF6F8E" stroke="#26324D" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- loupe handle, from the lens down to the right pincer -->
+  <path d="M338 302 L392 356" stroke="#26324D" stroke-width="32" stroke-linecap="round"/>
+  <path d="M338 302 L392 356" stroke="#D2402A" stroke-width="18" stroke-linecap="round"/>
+  <path d="M341 305 L356 320" stroke="#8E2A20" stroke-width="18"/>
+  <!-- lens over the right eye: magnified code, duplicate lines in red -->
+  <circle cx="300" cy="262" r="58" fill="url(#glass)"/>
+  <g clip-path="url(#lens)" stroke-linecap="round" stroke-width="9">
+    <line x1="256" y1="230" x2="316" y2="230" stroke="#9DB4D6"/>
+    <rect x="236" y="244" width="130" height="20" fill="#FFD9DC"/>
+    <line x1="256" y1="254" x2="292" y2="254" stroke="#E8505B"/><line x1="304" y1="254" x2="346" y2="254" stroke="#3E5A9A"/>
+    <line x1="256" y1="278" x2="336" y2="278" stroke="#9DB4D6"/>
+    <rect x="236" y="292" width="130" height="20" fill="#FFD9DC"/>
+    <line x1="256" y1="302" x2="292" y2="302" stroke="#E8505B"/><line x1="304" y1="302" x2="346" y2="302" stroke="#3E5A9A"/>
+  </g>
+  <circle cx="300" cy="262" r="58" fill="none" stroke="#26324D" stroke-width="12"/>
+  <circle cx="300" cy="262" r="50" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.7"/>
+  <path d="M262 236 a42 42 0 0 1 24 -16" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- right arm and pincer closed around the handle -->
+  <path d="M378 318 q22 18 30 40" stroke="#26324D" stroke-width="24" fill="none" stroke-linecap="round"/>
+  <path d="M378 318 q22 18 30 40" stroke="#F37A3C" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M396 384 c-22 -2 -32 -28 -16 -42 c10 8 24 6 32 -4 c18 14 8 46 -16 46 z" fill="url(#shell)" stroke="#26324D" stroke-width="7" stroke-linejoin="round"/>
+</svg>

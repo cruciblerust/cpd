@@ -1,0 +1,10 @@
+{
+  "comment": "Corpora for docs/paper. Each is pinned by commit so every number in the paper reproduces. Fetch with bench/fetch.sh.",
+  "corpora": [
+    { "name": "framework", "repo": "https://github.com/laravel/rust-framework", "sha": "3693a2dc291f2c0508ca3209cac50f0087fa7f05", "lang": "rust", "role": "Laravel for Rust itself: the framework crates, macros and tests" },
+    { "name": "skeleton",  "repo": "https://github.com/laravel/rust",           "sha": "af5a71e6cc376e17101377af2498388d3012c1b6", "lang": "rust", "role": "the official application skeleton" },
+    { "name": "admin",     "repo": "https://github.com/n7olkachev/laravel-rust-admin", "sha": "b0ca93da994b250abd0ce633c5ef58dc7c40a160", "lang": "rust", "role": "a third-party admin-panel package with a demo application" },
+    { "name": "inertia",   "repo": "https://github.com/inertiajs/inertia-laravel-rust", "sha": "7e5d4ff560d1baddfbd4848f405ab4c0416ebfe4", "lang": "rust", "role": "the Inertia adapter" },
+    { "name": "phpcpdnext","repo": "https://github.com/phpcpd-next/phpcpd",     "sha": "038880d1756f69e2040c3deba5b7bf86f5b5bad4", "lang": "php",  "role": "PHP baseline for token density (src/ only)" }
+  ]
+}

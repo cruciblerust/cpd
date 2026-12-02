@@ -1,0 +1,14 @@
+{
+  "name": "cargo-cpd",
+  "owner": {
+    "name": "Luciano Federico Pereira",
+    "url": "https://github.com/lucianofedericopereira"
+  },
+  "plugins": [
+    {
+      "name": "cargo-cpd",
+      "source": "./plugin",
+      "description": "Find duplicated code and orphan .rs files in Rust and Laravel for Rust projects."
+    }
+  ]
+}

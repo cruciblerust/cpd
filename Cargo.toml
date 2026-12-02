@@ -1,0 +1,30 @@
+[package]
+name = "cargo-cpd"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Copy/paste and orphan-file detection for Rust, with a first-class Laravel for Rust preset."
+license = "MIT"
+repository = "https://github.com/cruciblerust/cpd"
+homepage = "https://cruciblerust.github.io/cpd/"
+exclude = ["/bench", "/site", "/docs/paper/*.pdf", "/.github"]
+authors = ["Luciano Federico Pereira <https://github.com/lucianofedericopereira>"]
+readme = "README.md"
+keywords = ["cargo-subcommand", "duplication", "clone-detection", "dead-code", "laravel"]
+categories = ["development-tools", "development-tools::cargo-plugins"]
+
+[[bin]]
+name = "cargo-cpd"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+ignore = "0.4"
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+[dev-dependencies]
+tempfile = "3"

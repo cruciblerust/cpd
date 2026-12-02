@@ -1,0 +1,37 @@
+# Rust build output
+/target
+**/*.rs.bk
+*.profraw
+*.profdata
+
+# Benchmark corpora: fetched by bench/fetch.sh at pinned commits, never committed
+/bench/corpora
+
+# LaTeX build files (docs/paper/build.sh removes them; this catches a manual run)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Site check tooling (site/scripts/check-site.mjs installs it, never part of the site)
+node_modules/
+package-lock.json
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

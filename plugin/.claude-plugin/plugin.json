@@ -1,0 +1,17 @@
+{
+  "name": "cargo-cpd",
+  "description": "Find duplicated code and orphan .rs files in Rust and Laravel for Rust projects.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Luciano Federico Pereira",
+    "url": "https://github.com/lucianofedericopereira"
+  },
+  "license": "MIT",
+  "keywords": [
+    "rust",
+    "laravel",
+    "duplication",
+    "dead-code",
+    "clone-detection"
+  ]
+}

@@ -1,0 +1,49 @@
+/* cargo-cpd additions on top of site.css (Crucible's stylesheet, unchanged
+   apart from its palette). Kept separate so site.css can be refreshed from
+   cruciblephp.com without merging. */
+
+/* The mascot is a picture, not a glyph: square, with its own background. */
+img.logo-mark { width: 1em; height: 1em; vertical-align: -0.16em; border-radius: 22%; }
+img.logo-mark--sm { width: 1.2em; height: 1.2em; vertical-align: -0.3em; }
+.hero-visual { width: clamp(180px, 130px + 12vw, 300px); }
+img.hero-mark { border-radius: 24px; box-shadow: var(--shadow); }
+
+/* Agent output is long lines: wrap them instead of scrolling sideways. */
+.demo-wrap { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Support */
+.btn-heart { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.btn--support:hover .btn-heart { fill: currentColor; }
+.btn--primary .btn-heart { fill: currentColor; }
+.support-card {
+  display: flex; gap: 28px; align-items: flex-start;
+  margin-top: 24px; padding: 28px;
+  border: 2px solid var(--accent); border-radius: var(--radius);
+  text-align: left;
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg-subtle));
+  box-shadow: var(--shadow);
+}
+.support-mascot { flex: none; width: 120px; height: 120px; border-radius: 22%; }
+.support-lead { font-size: 1.125rem; margin-top: 0; }
+.cta.cta--left { justify-content: flex-start; margin-top: 18px; }
+@media (max-width: 640px) {
+  .support-card { flex-direction: column; align-items: center; text-align: center; padding: 22px; }
+  .cta.cta--left { justify-content: center; }
+}
+.nav a.link[href="#support"] { color: var(--accent); }
+
+footer .small { font-size: 0.8125rem; }
+
+/* Display font: Chocho Aura by Lettertype Studio, the same face as the
+   phpcpd-next mascot's lettering. Titles and headings only; body text stays
+   in the system font. Subset to Latin, so the file is small. */
+@font-face {
+  font-family: "Chocho Aura";
+  src: url("fonts/chocho-aura.woff2") format("woff2");
+  font-display: swap;
+}
+h1, h2, .nav .brand, .changelog-layout .title {
+  font-family: "Chocho Aura", var(--sans);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
