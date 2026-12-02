@@ -4,6 +4,11 @@
 
 # cargo-cpd
 
+[![crates.io](https://img.shields.io/crates/v/cargo-cpd.svg)](https://crates.io/crates/cargo-cpd)
+[![downloads](https://img.shields.io/crates/d/cargo-cpd.svg)](https://crates.io/crates/cargo-cpd)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![site](https://img.shields.io/badge/site-cruciblerust.github.io%2Fcpd-b8361f.svg)](https://cruciblerust.github.io/cpd/)
+
 **Copy/paste and orphan detection for Rust, built for Laravel for Rust apps
 and the agents that write them.**
 
